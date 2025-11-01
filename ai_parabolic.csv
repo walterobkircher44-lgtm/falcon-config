@@ -1,0 +1,9 @@
+Symbol,AutoLot,RiskPercent,Slippage,MaxSpread,AllowLong,AllowShort,ATRMulti_Trailing,On_Pyramiding,PSAR_Step,PSAR_Max,TrailStartATR,TrailStepATR
+EURUSD,true,0.5,0.1,30,true,true,1.0,true,0.02,0.20,1.0,0.5
+USDJPY,true,0.5,0.1,30,true,true,1.0,true,0.02,0.20,1.0,0.5
+GBPUSD,true,0.5,0.1,30,true,true,1.0,true,0.02,0.20,1.0,0.5
+AUDUSD,true,0.5,0.1,30,true,true,1.0,true,0.02,0.20,1.0,0.5
+NZDUSD,true,0.5,0.1,30,true,true,1.0,true,0.02,0.20,1.0,0.5
+USDCAD,true,0.5,0.1,30,true,true,1.0,true,0.02,0.20,1.0,0.5
+EURJPY,true,0.5,0.1,30,true,true,1.0,true,0.02,0.20,1.0,0.5
+GBPJPY,true,0.5,0.1,30,true,true,1.0,true,0.02,0.20,1.0,0.5
